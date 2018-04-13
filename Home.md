@@ -10,3 +10,5 @@
 4. Click the Install button in GitHub
 
 [Read Waffle's instructions if this is not obvious enough :wink: ](https://help.waffle.io/wafflebot-basics/getting-started-with-the-wafflebot/how-do-i-install-wafflebot)
+
+And then [read how to use WaffleBot](https://help.waffle.io/wafflebot-basics/getting-started-with-the-wafflebot/how-to-use-wafflebot)
